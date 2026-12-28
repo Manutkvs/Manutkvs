@@ -56,7 +56,7 @@ A collection of personal projects focused on programming, experimentation, and c
 
 <div align="center">
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=Manutkvs&show_icons=true&theme=tokyonight&hide_border=true" />
+
 
 <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Manutkvs&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&size_weight=0.5&count_weight=0.5" />
 
