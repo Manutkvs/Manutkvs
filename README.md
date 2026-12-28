@@ -4,32 +4,33 @@
 
 # MANU
 
-### Cybersecurity Student | Developer
+### Cybersecurity Engineering Student | Software Developer
 
-Construyendo, experimentando y aprendiendo sobre tecnología y ciberseguridad.
+Exploring technology, building software, and understanding how systems work.
 
 <img src="https://img.shields.io/badge/CYBERSECURITY-0d1117?style=for-the-badge&logo=linux&logoColor=58a6ff" />
-<img src="https://img.shields.io/badge/PYTHON-0d1117?style=for-the-badge&logo=python&logoColor=58a6ff" />
+<img src="https://img.shields.io/badge/SOFTWARE%20DEVELOPMENT-0d1117?style=for-the-badge&logo=visualstudiocode&logoColor=58a6ff" />
 <img src="https://img.shields.io/badge/OPEN%20SOURCE-0d1117?style=for-the-badge&logo=github&logoColor=58a6ff" />
 
 </div>
 
 ---
 
-## SOBRE MÍ
+## ABOUT ME
 
-Soy estudiante de **Ingeniería en Ciberseguridad**, interesado en el desarrollo de software, la seguridad informática y el funcionamiento interno de los sistemas.
+I'm a **Cybersecurity Engineering student** interested in software development, computer systems, and information security.
 
-Me gusta aprender mediante la experimentación, desarrollar herramientas propias y convertir los conocimientos adquiridos en proyectos prácticos.
+I enjoy understanding how technology works under the hood, experimenting with different tools, and developing my own solutions through hands-on learning.
 
-Mi objetivo es construir un portafolio que refleje mi evolución como desarrollador y futuro profesional de la ciberseguridad.
+My goal is to build a solid technical foundation, explore new technologies, and document my progress through practical projects.
 
-- Actualmente aprendiendo programación y fundamentos de ciberseguridad.
-- Interesado en Linux, redes, OSINT y seguridad informática.
-- Desarrollando proyectos personales con Python y C.
-- Documentando mi aprendizaje a través de GitHub.
+- Currently strengthening my programming skills.
+- Exploring Linux, networking, and operating systems.
+- Working with Python and C.
+- Interested in software architecture and cybersecurity.
+- Building personal projects and documenting my learning journey.
 
-## TECNOLOGÍAS Y HERRAMIENTAS
+## TECHNOLOGIES & TOOLS
 
 <div align="center">
 
@@ -37,24 +38,21 @@ Mi objetivo es construir un portafolio que refleje mi evolución como desarrolla
 
 </div>
 
+## WHAT I'M CURRENTLY LEARNING
 
+- **Programming:** Python, C and software development fundamentals.
+- **Operating Systems:** Linux, command-line environments and system administration.
+- **Networking:** Network fundamentals, protocols and infrastructure.
+- **Cybersecurity:** Information security, system security and practical security concepts.
+- **Development:** Building personal tools and exploring software architecture.
 
-### OSINT Username Finder
+## PROJECTS
 
-Herramienta desarrollada en Python que permite consultar la presencia de nombres de usuario en diferentes plataformas mediante información públicamente accesible.
+A collection of personal projects focused on programming, experimentation, and continuous learning.
 
-**Características:**
-- Búsqueda en GitHub, Reddit, Twitch, Instagram y TikTok.
-- Interfaz gráfica con CustomTkinter.
-- Consultas HTTP mediante Requests.
-- Extracción de información con BeautifulSoup.
-- Procesamiento de búsquedas en segundo plano.
+*More projects coming soon.*
 
-**Tecnologías:** Python · CustomTkinter · Requests · BeautifulSoup4
-
-[Explorar repositorio →](https://github.com/Manutkvs/osint-username-finder)
-
-## ESTADÍSTICAS DE GITHUB
+## GITHUB STATISTICS
 
 <div align="center">
 
@@ -64,20 +62,11 @@ Herramienta desarrollada en Python que permite consultar la presencia de nombres
 
 </div>
 
-## OBJETIVOS ACTUALES
-
-- Fortalecer mis conocimientos de programación en C y Python.
-- Profundizar en Linux y sistemas operativos.
-- Aprender sobre redes y protocolos.
-- Explorar el campo de OSINT y análisis de información pública.
-- Desarrollar herramientas relacionadas con ciberseguridad.
-- Construir proyectos propios y compartirlos con la comunidad.
-
 ---
 
 <div align="center">
 
-### Construyendo conocimiento, proyecto por proyecto.
+### Building knowledge, one project at a time.
 
 <img src="https://img.shields.io/badge/Manutkvs-0d1117?style=for-the-badge&logo=github&logoColor=58a6ff" />
 
