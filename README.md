@@ -1,12 +1,8 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,100:161b22&height=180&section=header&text=MANU&fontSize=55&fontColor=58a6ff&fontAlignY=45&desc=Cybersecurity%20Engineering%20Student&descAlignY=68&descSize=16" />
-
-
+<div align="center">
 
 # MANU
 
 ### Cybersecurity Engineering Student | Software Developer
-...
-
 
 Exploring technology, building software, and understanding how systems work.
 
@@ -53,7 +49,6 @@ My goal is to build a solid technical foundation, explore new technologies, and 
 <div align="center">
 
 <img width="49%" src="./assets/top-langs.svg" />
-
 
 </div>
 
