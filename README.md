@@ -1,12 +1,12 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Cybersecurity+Engineering+Student;Exploring+Linux+%26+Systems;Building+tools+in+Go+%26+C;Always+learning..." alt="Typing SVG" />
-</div>
+<img width="100%" src="./assets/banner.png" alt="Banner" />
 
 <div align="center">
 
 # MANU
 
 ### Cybersecurity Engineering Student | Software Developer
+...
+
 
 Exploring technology, building software, and understanding how systems work.
 
