@@ -1,5 +1,3 @@
-# MANU
-
 <div align="center">
 
 # MANU
@@ -46,17 +44,9 @@ My goal is to build a solid technical foundation, explore new technologies, and 
 - **Cybersecurity:** Information security, system security and practical security concepts.
 - **Development:** Building personal tools and exploring software architecture.
 
-## PROJECTS
-
-A collection of personal projects focused on programming, experimentation, and continuous learning.
-
-*More projects coming soon.*
-
 ## GITHUB STATISTICS
 
 <div align="center">
-
-
 
 <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Manutkvs&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&size_weight=0.5&count_weight=0.5" />
 
