@@ -48,7 +48,8 @@ My goal is to build a solid technical foundation, explore new technologies, and 
 
 <div align="center">
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Manutkvs&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&size_weight=0.5&count_weight=0.5" />
+<img width="49%" src="./assets/top-langs.svg" />
+
 
 </div>
 
