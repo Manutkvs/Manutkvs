@@ -60,4 +60,5 @@ My goal is to build a solid technical foundation, explore new technologies, and 
 
 <img src="https://img.shields.io/badge/Manutkvs-0d1117?style=for-the-badge&logo=github&logoColor=58a6ff" />
 
-</div>
+</div> 
+
