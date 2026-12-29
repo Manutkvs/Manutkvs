@@ -1,6 +1,7 @@
-<img width="100%" src="./assets/banner.png" alt="Banner" />
-
 <div align="center">
+  <img height="180" src="./assets/banner.png" alt="Banner" />
+</div>
+
 
 # MANU
 
