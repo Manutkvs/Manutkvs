@@ -1,6 +1,5 @@
-<div align="center">
-  <img height="180" src="./assets/banner.png" alt="Banner" />
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,100:161b22&height=180&section=header&text=MANU&fontSize=55&fontColor=58a6ff&fontAlignY=45&desc=Cybersecurity%20Engineering%20Student&descAlignY=68&descSize=16" />
+
 
 
 # MANU
